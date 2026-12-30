@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>UNMAPPED: sobrevivência em primeira pessoa</title>
+<meta name="description" content="Jogo de sobrevivência em primeira pessoa e mundo aberto. Reviste prédios abandonados, tire da mata o que falta e leve a própria luz.">
+<link rel="canonical" href="https://playunmapped.com/">
+<meta name="theme-color" content="#060706">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:url" content="https://playunmapped.com/">
+<meta property="og:title" content="UNMAPPED">
+<meta property="og:description" content="O mapa termina aqui. Sobrevivência em primeira pessoa e mundo aberto.">
+<meta property="og:image" content="https://playunmapped.com/img/compartilhar.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="img/icone.png" type="image/png">
+<link rel="apple-touch-icon" href="img/icone.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sofia+Sans+Extra+Condensed:wght@800&family=Sofia+Sans:wght@400;600&display=swap">
+<link rel="stylesheet" href="estilo.css">
+<script src="convite.js" defer></script>
+<script src="idiomas.js" defer></script>
+<script src="cena.js" defer></script>
+<script src="site.js" defer></script>
+</head>
+<body>
+
+<header class="topo">
+  <a class="marca" href="#inicio" aria-label="UNMAPPED, voltar ao início"><img src="img/logo-800.webp" width="800" height="162" alt=""></a>
+  <nav aria-label="Seções">
+    <a href="#jogo">O jogo</a>
+    <a href="#mochila">Mochila</a>
+    <a href="#imagens">Imagens</a>
+    <a href="#perguntas">Perguntas</a>
+  </nav>
+  <a class="botao" data-discord>Discord em breve</a>
+  <div class="lingua"></div>
+</header>
+
+<main>
+
+<section class="abertura" id="inicio">
+  <div class="palco">
+    <img class="foto" src="img/rua-1200.webp" width="1200" height="600" fetchpriority="high" alt="Rua abandonada: um carro queimado no asfalto rachado, um prédio de concreto e a mata em volta.">
+    <canvas class="camera" aria-hidden="true"></canvas>
+    <canvas class="folhas" aria-hidden="true"></canvas>
+    <div class="titulo">
+      <h1><img src="img/logo-1637.webp" srcset="img/logo-800.webp 800w, img/logo-1637.webp 1637w" sizes="(min-width: 700px) 72vw, 94vw" width="1637" height="332" alt="UNMAPPED"></h1>
+      <p>O mapa termina aqui.</p>
+      <div class="acoes">
+        <a class="botao" data-discord>Discord em breve</a>
+        <a class="botao vazado" href="#jogo">Conhecer o jogo</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="chegada" id="jogo">
+  <p class="largura"><span>Você chega sem nada.</span> <span>O que sobrou está nos prédios.</span> <span>O que falta está na mata.</span></p>
+</section>
+
+<section class="cenas" aria-label="O que você faz no jogo">
+  <article class="cena">
+    <img src="img/entrada-2400.webp" srcset="img/entrada-1200.webp 1200w, img/entrada-2400.webp 2400w" sizes="max(100vw, 218vh)" width="2400" height="1100" loading="lazy" decoding="async" alt="Entrada de um prédio de concreto abandonado, com o corredor escuro atrás da porta.">
+    <div class="largura"><div class="texto">
+      <h2>Entre</h2>
+      <p>O prédio está aberto. Suba os andares, abra as portas e reviste o que ficou: guarda&#8209;roupas, geladeiras, gavetas, porta&#8209;malas.</p>
+    </div></div>
+  </article>
+  <article class="cena direita">
+    <img src="img/mata-2400.webp" srcset="img/mata-1200.webp 1200w, img/mata-2400.webp 2400w" sizes="max(100vw, 184vh)" width="2400" height="1307" loading="lazy" decoding="async" alt="Mata de pinheiros altos com capim seco e uma rocha no primeiro plano.">
+    <div class="largura"><div class="texto">
+      <h2>Derrube</h2>
+      <p>As árvores caem inteiras e as rochas quebram em pedaços. O primeiro machado é uma chapa enferrujada amarrada num galho.</p>
+    </div></div>
+  </article>
+  <article class="cena">
+    <img src="img/tocha-2400.webp" srcset="img/tocha-1200.webp 1200w, img/tocha-2400.webp 2400w" sizes="max(100vw, 199vh)" width="2400" height="1206" loading="lazy" decoding="async" alt="Corredor de um prédio iluminado pela tocha acesa na mão do jogador." style="object-position: 72% 50%">
+    <div class="largura"><div class="texto">
+      <h2>Acenda</h2>
+      <p>De noite, só existe o que a sua tocha alcança.</p>
+    </div></div>
+  </article>
+</section>
+
+<section class="mochila" id="mochila">
+  <div class="largura">
+    <div class="ficha">
+      <h2>Escolha o que levar</h2>
+      <p class="guia"><span>Cada coisa ocupa o espaço que tem.</span> <span class="so-mouse">Arraste para arrumar, como no jogo.</span><span class="so-toque">Toque num item para ver de perto.</span></p>
+      <div class="exposto" aria-live="polite">
+        <div class="retrato"><img alt="" width="512" height="512" src="img/itens/cannedfood-g.webp"></div>
+        <div>
+          <h3>Comida enlatada</h3>
+          <p class="fala">Conserva sem data legível. A lata está amassada, mas fechada.</p>
+        </div>
+      </div>
+    </div>
+    <div class="painel">
+      <p class="cabeca"><b>Mochila</b> <span>6 x 7</span></p>
+      <div class="grade" role="group" aria-label="Itens na mochila"></div>
+    </div>
+  </div>
+</section>
+
+<section class="imagens" id="imagens">
+  <h2 class="largura">Capturado no jogo</h2>
+  <div class="mosaico">
+    <button type="button" data-grande="img/van-2400.webp"><img src="img/van-1200.webp" width="1200" height="675" loading="lazy" decoding="async" alt="Van enferrujada parada em frente ao prédio"></button>
+    <button type="button" data-grande="img/casa-1600.webp"><img src="img/casa-800.webp" width="800" height="450" loading="lazy" decoding="async" alt="Casa abandonada no meio do capim alto"></button>
+    <button type="button" data-grande="img/quarto-1600.webp"><img src="img/quarto-800.webp" width="800" height="450" loading="lazy" decoding="async" alt="Quarto com a cama ainda feita e o papel de parede rasgado"></button>
+    <button type="button" data-grande="img/escada-1600.webp"><img src="img/escada-800.webp" width="800" height="450" loading="lazy" decoding="async" alt="Escada do prédio, com a tinta verde descascando"></button>
+    <button type="button" data-grande="img/machado-1600.webp"><img src="img/machado-800.webp" width="800" height="402" loading="lazy" decoding="async" alt="Machado de metal na mão, no meio da rua"></button>
+    <button type="button" data-grande="img/sala-1600.webp"><img src="img/sala-800.webp" width="800" height="450" loading="lazy" decoding="async" alt="Sala revirada, com a porta do quarto aberta"></button>
+    <button type="button" data-grande="img/esquina-1600.webp"><img src="img/esquina-800.webp" width="800" height="450" loading="lazy" decoding="async" alt="Esquina do prédio com o muro caído e a mata atrás"></button>
+  </div>
+</section>
+
+<section class="perguntas" id="perguntas">
+  <div class="largura">
+    <h2>Perguntas</h2>
+    <div>
+      <details open><summary>Quando o jogo sai?</summary><p>Ainda não há data. O UNMAPPED está em desenvolvimento, e as novidades saem primeiro no Discord.</p></details>
+      <details><summary>Já dá para jogar?</summary><p>Ainda não existe uma versão aberta ao público. Quando existir, o aviso sai no Discord.</p></details>
+      <details><summary>Dá para jogar com outras pessoas?</summary><p>Sim. O jogo é feito para se jogar sozinho ou com outras pessoas num servidor.</p></details>
+      <details><summary>Em que plataforma?</summary><p>PC com Windows.</p></details>
+      <details><summary>As imagens são do jogo?</summary><p>São capturas do jogo rodando, com ajuste de cor. Ele ainda está em desenvolvimento e tudo pode mudar.</p></details>
+    </div>
+  </div>
+</section>
+
+<section class="convite">
+  <div class="largura">
+    <h2>Ajude a desenhar o resto do mapa</h2>
+    <p>No Discord você acompanha cada versão, deixa sugestões e fala com quem faz o jogo.</p>
+    <a class="botao" data-discord>Discord em breve</a>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="largura">
+    <img src="img/logo-800.webp" width="800" height="162" alt="UNMAPPED" loading="lazy" decoding="async">
+    <p>© 2026 UNMAPPED. Todos os direitos reservados.</p>
+  </div>
+</footer>
+
+<dialog class="luz" aria-label="Imagem ampliada">
+  <img alt="">
+  <p></p>
+  <button type="button" class="volta" aria-label="Imagem anterior"></button>
+  <button type="button" class="segue" aria-label="Próxima imagem"></button>
+  <button type="button" class="fecha" aria-label="Fechar"></button>
+</dialog>
+
+</body>
+</html>
