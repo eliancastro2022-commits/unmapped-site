@@ -98,14 +98,14 @@ const TEXTOS = [
   ['© 2026 UNMAPPED. Todos os direitos reservados.', '© 2026 UNMAPPED. All rights reserved.', '© 2026 UNMAPPED. Todos los derechos reservados.'],
 ];
 
-const tabela = new Map(TEXTOS.map((linha) => [linha[0], linha]));
+const tabela = new Map([...TEXTOS, ...(window.TEXTOS_DIARIO ?? [])].map((linha) => [linha[0], linha]));
 let lingua = 0;
 const t = (pt) => tabela.get(pt)?.[lingua] ?? pt;
 
 /* Guarda o português de cada texto da página, para poder ir e voltar. */
 const limpo = (s) => s.replace(/\u2011/g, '-').replace(/\s+/g, ' ').trim(), trechos = [];
 const anda = document.createTreeWalker(document.documentElement, NodeFilter.SHOW_TEXT, (n) => (n.data.trim() && !n.parentElement.closest('script, style') ? NodeFilter.FILTER_ACCEPT : NodeFilter.FILTER_REJECT));
-while (anda.nextNode()) { const no = anda.currentNode; trechos.push({ pt: limpo(no.data), poe: (s) => { no.data = s; } }); }
+while (anda.nextNode()) { const no = anda.currentNode, [antes] = no.data.match(/^\s*/), [depois] = no.data.match(/\s*$/); trechos.push({ pt: limpo(no.data), poe: (s) => { no.data = antes + s + depois; } }); } // o espaço das pontas fica, senão a frase gruda no link ao lado
 for (const atributo of ['alt', 'aria-label', 'content'])
   for (const e of document.querySelectorAll(atributo === 'content' ? 'meta[name=description]' : `[${atributo}]`)) if (e.getAttribute(atributo)) trechos.push({ pt: limpo(e.getAttribute(atributo)), poe: (s) => e.setAttribute(atributo, s) });
 

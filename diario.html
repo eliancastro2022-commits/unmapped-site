@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Diário: UNMAPPED</title>
+<meta name="description" content="O que mudou no UNMAPPED, com as imagens de cada etapa do desenvolvimento.">
+<link rel="canonical" href="https://playunmapped.com/diario">
+<meta name="theme-color" content="#060706">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:url" content="https://playunmapped.com/diario">
+<meta property="og:title" content="Diário: UNMAPPED">
+<meta property="og:description" content="O que mudou no jogo, com as imagens de cada etapa.">
+<meta property="og:image" content="https://playunmapped.com/img/diario/compartilhar.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="img/icone.png" type="image/png">
+<link rel="apple-touch-icon" href="img/icone.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sofia+Sans+Extra+Condensed:wght@800&family=Sofia+Sans:wght@400;600&display=swap">
+<link rel="stylesheet" href="estilo.css">
+<link rel="stylesheet" href="diario.css">
+<script src="convite.js" defer></script>
+<script src="textos-diario.js" defer></script>
+<script src="idiomas.js" defer></script>
+<script src="diario.js" defer></script>
+</head>
+<body>
+
+<header class="topo cheio">
+  <a class="marca" href="./" aria-label="UNMAPPED, página inicial"><img src="img/logo-800.webp" width="800" height="162" alt=""></a>
+  <nav aria-label="Seções">
+    <a href="./#jogo">O jogo</a>
+    <a href="./#mochila">Mochila</a>
+    <a href="./#imagens">Imagens</a>
+    <a href="diario" aria-current="page">Diário</a>
+    <a href="./#perguntas">Perguntas</a>
+  </nav>
+  <a class="botao" data-discord>Discord em breve</a>
+  <div class="lingua"></div>
+</header>
+
+<!-- Postagem nova: copie um <article> inteiro, ponha em cima dos outros, troque o id, as datas e as fotos,
+     e escreva cada frase nos três idiomas em textos-diario.js. A chamada da página inicial fica em index.html. -->
+<main class="diario">
+
+<section class="capa">
+  <div class="largura">
+    <h1>Diário</h1>
+    <p>O que mudou no jogo, com as imagens de cada etapa. Tudo ainda está em desenvolvimento e pode mudar.</p>
+  </div>
+</section>
+
+<article class="post largura" id="sobreviventes">
+  <header>
+    <h2>Os primeiros sobreviventes</h2>
+    <time datetime="2026-12-31" data-de="2026-12-30">30 e 31 de dezembro de 2026</time>
+  </header>
+  <figure class="frente">
+    <img src="img/diario/rostos-2000.webp" srcset="img/diario/rostos-1000.webp 1000w, img/diario/rostos-2000.webp 2000w" sizes="(min-width: 1600px) 1440px, 92vw" width="2000" height="1125" fetchpriority="high" alt="Rostos de um homem de cabelo preto e de uma mulher ruiva, com olheiras e manchas na pele.">
+    <figcaption>Os poros, as manchas e as olheiras são de propósito, para parecerem pessoas cansadas.</figcaption>
+  </figure>
+  <div class="relato">
+    <p>Até o dia 30, todo jogador era um boneco amarelo. A cor era de propósito: ninguém esquecia que aquele corpo era provisório. No dia 31, os dois primeiros sobreviventes entraram no lugar dele.</p>
+    <p>Os rostos partem do MetaHuman, da Epic, e são de pessoas inventadas. As roupas foram feitas para o jogo: o pano foi solto em cima do corpo, numa simulação de tecido, e caiu sozinho.</p>
+  </div>
+  <div class="provas">
+    <figure>
+      <div class="corte" style="aspect-ratio: 120 / 61">
+        <img src="img/diario/pessoas-960.webp" srcset="img/diario/pessoas-700.webp 700w, img/diario/pessoas-960.webp 960w" sizes="(min-width: 900px) 58vw, 92vw" width="960" height="488" loading="lazy" decoding="async" alt="Um homem e uma mulher parados na mesma rua.">
+        <img class="antes" src="img/diario/bonecos-1200.webp" srcset="img/diario/bonecos-700.webp 700w, img/diario/bonecos-1200.webp 1200w" sizes="(min-width: 900px) 58vw, 92vw" width="1200" height="610" loading="lazy" decoding="async" alt="Dois bonecos amarelos sem rosto parados na rua.">
+        <span>Antes</span><span>Depois</span>
+        <input type="range" min="0" max="100" step="0.1" value="50" aria-label="Comparar antes e depois">
+        <i></i>
+      </div>
+      <figcaption>A mesma rua, com o boneco provisório e com os primeiros sobreviventes. Arraste para comparar.</figcaption>
+    </figure>
+    <figure>
+      <img src="img/diario/roupas-1600.webp" srcset="img/diario/roupas-800.webp 800w, img/diario/roupas-1600.webp 1600w" sizes="(min-width: 900px) 58vw, 92vw" width="1600" height="900" loading="lazy" decoding="async" alt="O homem de jaqueta verde e a mulher de camiseta clara, de frente e de lado, com calça cinza e botas.">
+      <figcaption>A primeira roupa completa: jaqueta, camiseta, calça e bota.</figcaption>
+    </figure>
+    <figure>
+      <img src="img/diario/cem-1600.webp" srcset="img/diario/cem-800.webp 800w, img/diario/cem-1600.webp 1600w" sizes="(min-width: 900px) 58vw, 92vw" width="1600" height="900" loading="lazy" decoding="async" alt="Cem personagens andando, correndo e agachando num chão vazio.">
+      <figcaption>Teste de peso com 100 pessoas na mesma cena. Quem está longe usa um modelo mais simples.</figcaption>
+    </figure>
+  </div>
+</article>
+
+<article class="post largura" id="tiros">
+  <header>
+    <h2>Os primeiros tiros</h2>
+    <time datetime="2026-12-31" data-de="2026-12-30">30 e 31 de dezembro de 2026</time>
+  </header>
+  <figure class="frente">
+    <img src="img/diario/armas-2000.webp" srcset="img/diario/armas-1000.webp 1000w, img/diario/armas-2000.webp 2000w" sizes="(min-width: 1600px) 1440px, 92vw" width="2000" height="1125" loading="lazy" decoding="async" alt="Lança, arco, bastão com pregos, faca e cinco armas curtas sobre uma mesa escura, com as caixas de munição.">
+    <figcaption>As primeiras armas e munições, todas na mesma escala.</figcaption>
+  </figure>
+  <div class="relato">
+    <p>As nove primeiras armas foram feitas para o jogo, da lança de vergalhão à pistola militar. Os nomes e as marcas são inventados.</p>
+    <p>O clarão do tiro dura no máximo cinco centésimos de segundo, para não esconder o alvo.</p>
+    <p>A mão também foi refeita. Ela parecia de boneco porque o pulso estava dobrado demais. Na primeira tentativa de recarga, o braço tapava 39% da tela. Agora tapa 2%.</p>
+  </div>
+  <div class="provas">
+    <figure>
+      <video src="img/diario/tiros.mp4" poster="img/diario/tiros.webp" width="1040" height="584" controls muted loop playsinline preload="none" aria-label="Vídeo: tiros de revólver na rua, em primeira pessoa."></video>
+      <figcaption>O revólver Arvok R6, gravado dentro do jogo: dois tiros na velocidade normal e os outros em câmera lenta.</figcaption>
+    </figure>
+    <figure>
+      <div class="corte">
+        <img src="img/diario/mao-depois-1080.webp" srcset="img/diario/mao-depois-700.webp 700w, img/diario/mao-depois-1080.webp 1080w" sizes="(min-width: 900px) 58vw, 92vw" width="1080" height="608" loading="lazy" decoding="async" alt="A mão refeita segurando a mesma pistola com as duas mãos firmes.">
+        <img class="antes" src="img/diario/mao-antes-1080.webp" srcset="img/diario/mao-antes-700.webp 700w, img/diario/mao-antes-1080.webp 1080w" sizes="(min-width: 900px) 58vw, 92vw" width="1080" height="608" loading="lazy" decoding="async" alt="Mão com o pulso muito dobrado segurando a pistola.">
+        <span>Antes</span><span>Depois</span>
+        <input type="range" min="0" max="100" step="0.1" value="50" aria-label="Comparar antes e depois">
+        <i></i>
+      </div>
+      <figcaption>A mão antes e depois de refeita, no mesmo ângulo e na mesma luz.</figcaption>
+    </figure>
+    <figure>
+      <video src="img/diario/recarga.mp4" poster="img/diario/recarga.webp" width="1280" height="720" controls muted loop playsinline preload="none" aria-label="Vídeo: recarga da pistola Volgrat em primeira pessoa."></video>
+      <figcaption>A recarga da pistola Volgrat: primeiro com bala na arma, depois com ela vazia. O fundo é só um estúdio de teste.</figcaption>
+    </figure>
+  </div>
+</article>
+
+<article class="post largura" id="rua">
+  <header>
+    <h2>Das caixas cinza à rua</h2>
+    <time datetime="2026-12-30" data-de="2026-12-28">28 a 30 de dezembro de 2026</time>
+  </header>
+  <figure class="frente">
+    <div class="corte">
+      <img src="img/diario/rua-depois-1600.webp" srcset="img/diario/rua-depois-800.webp 800w, img/diario/rua-depois-1600.webp 1600w" sizes="(min-width: 1600px) 1440px, 92vw" width="1600" height="900" loading="lazy" decoding="async" alt="A mesma rua com luz mais suave, um muro caído e mato na base do prédio.">
+      <img class="antes" src="img/diario/rua-antes-1600.webp" srcset="img/diario/rua-antes-800.webp 800w, img/diario/rua-antes-1600.webp 1600w" sizes="(min-width: 1600px) 1440px, 92vw" width="1600" height="900" loading="lazy" decoding="async" alt="A rua e o prédio de concreto com luz forte e capim alto encostado na parede.">
+      <span>Antes</span><span>Depois</span>
+      <input type="range" min="0" max="100" step="0.1" value="72" aria-label="Comparar antes e depois">
+      <i></i>
+    </div>
+    <figcaption>A mesma rua com menos de quatro horas de diferença. Mudaram a luz, o muro caído e o mato encostado no prédio.</figcaption>
+  </figure>
+  <div class="relato">
+    <p>O primeiro mapa tinha caixas, rampas e degraus, e mais nada. Ele servia para acertar andar, pular e subir. As árvores eram cones e cilindros, mas já caíam e nasciam de novo.</p>
+    <p>Na noite do mesmo dia já existia uma rua, montada com modelos gratuitos do Fab. No dia seguinte, três andares do prédio estavam abertos.</p>
+  </div>
+  <div class="provas">
+    <figure>
+      <img src="img/diario/mapa-cinza-1352.webp" srcset="img/diario/mapa-cinza-800.webp 800w, img/diario/mapa-cinza-1352.webp 1352w" sizes="(min-width: 900px) 58vw, 92vw" width="1352" height="760" loading="lazy" decoding="async" alt="Mapa de teste com rampas azuis e uma vermelha num chão cinza vazio.">
+      <figcaption>O primeiro mapa, visto no editor.</figcaption>
+    </figure>
+    <figure>
+      <div class="passos">
+        <img src="img/diario/arvore-1.webp" width="632" height="349" loading="lazy" decoding="async" alt="O boneco amarelo diante de uma árvore feita de cones.">
+        <img src="img/diario/arvore-2.webp" width="632" height="349" loading="lazy" decoding="async" alt="No lugar da árvore ficou só o toco.">
+        <img src="img/diario/arvore-3.webp" width="632" height="349" loading="lazy" decoding="async" alt="A árvore de cones está de pé outra vez.">
+      </div>
+      <figcaption>A árvore cai e, tempos depois, nasce de novo no mesmo lugar.</figcaption>
+    </figure>
+    <figure>
+      <img src="img/diario/quarto-1600.webp" srcset="img/diario/quarto-800.webp 800w, img/diario/quarto-1600.webp 1600w" sizes="(min-width: 900px) 58vw, 92vw" width="1600" height="900" loading="lazy" decoding="async" alt="Quarto abandonado com papel de parede rasgado e um colchão listrado sujo.">
+      <figcaption>Um dos quartos. O colchão, o travesseiro e a coberta foram feitos para o jogo.</figcaption>
+    </figure>
+  </div>
+</article>
+
+<section class="convite">
+  <div class="largura">
+    <h2>Ajude a desenhar o resto do mapa</h2>
+    <p>No Discord você acompanha cada versão, deixa sugestões e fala com quem faz o jogo.</p>
+    <a class="botao" data-discord>Discord em breve</a>
+  </div>
+</section>
+
+<section class="creditos largura" id="creditos">
+  <h3>Créditos</h3>
+  <p>O jogo usa estes modelos, com alterações, pela licença <a href="https://creativecommons.org/licenses/by/4.0/">Creative Commons Atribuição 4.0</a>:</p>
+  <ul>
+    <li><a href="https://www.fab.com/listings/ed740921-9f30-4444-8c8e-c55db80c7304">Old Abandoned Rusty Cars</a>, de OlegVerenko. As portas de trás da van foram separadas e ela ganhou um compartimento de carga.</li>
+    <li><a href="https://www.fab.com/listings/f9234209-1878-478e-928e-56e043b341d0">Wood Utility Poles</a>, de Eleanie. Os materiais foram refeitos.</li>
+    <li><a href="https://www.fab.com/listings/ee5cffe5-c01f-4129-b56b-70871730b5de">Abandoned &amp; junk Car</a>, de PLEXUS GAME ASSETS. Os materiais foram refeitos, e o carro ganhou uma versão desmontada.</li>
+  </ul>
+  <p>Também usa pacotes do Fab de Anjo, CropCraft Studios, EVOLVE Studio, Greenleaf Vision, Project Nature e Quixel. Os corpos e os rostos partem do MetaHuman, da Epic Games.</p>
+</section>
+
+</main>
+
+<footer>
+  <div class="largura">
+    <img src="img/logo-800.webp" width="800" height="162" alt="UNMAPPED" loading="lazy" decoding="async">
+    <p>© 2026 UNMAPPED. Todos os direitos reservados.</p>
+    <p><a href="diario">Diário</a> <a href="#creditos">Créditos</a></p>
+  </div>
+</footer>
+
+</body>
+</html>

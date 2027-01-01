@@ -34,7 +34,7 @@ p { text-wrap: pretty; }
 .topo nav { display: flex; gap: 1.75rem; margin-left: auto; }
 .topo nav a, .atual, .titulo p, .botao[data-discord]:not([href]) { text-shadow: 0 0 .5rem rgb(6 7 6 / .9), 0 1px 2px rgb(6 7 6 / .8); }
 .topo nav a { white-space: nowrap; font-size: 1.0625rem; text-decoration: none; padding-block: .4rem; box-shadow: inset 0 0 0 var(--sinal); transition: box-shadow .16s; }
-.topo nav a:hover { box-shadow: inset 0 -2px 0 var(--sinal); }
+.topo nav a:hover, .topo nav a[aria-current] { box-shadow: inset 0 -2px 0 var(--sinal); }
 .topo .botao { padding-block: .55rem .6rem; font-size: 1.0625rem; }
 
 /* Idioma */
@@ -126,6 +126,12 @@ p { text-wrap: pretty; }
 .segue { right: .5rem; top: calc(50% - 1.75rem); }
 .fecha { right: .5rem; top: .5rem; } .luz .fecha::before { width: 1.5rem; height: 0; border-width: 2px 0 0; } .fecha::after { content: ''; position: absolute; inset: 0; margin: auto; width: 1.5rem; border-top: 2px solid; height: 0; rotate: -45deg; }
 
+/* Chamada do Diário */
+.chamada { padding-top: clamp(6rem, 18vh, 12rem); }
+.chamada > .largura { display: grid; gap: 2.5rem clamp(3rem, 6vw, 7rem); }
+.chamada h3 { margin-top: clamp(1.5rem, 4vh, 2.5rem); }
+.chamada p { margin: .5rem 0 1.75rem; max-width: 34ch; color: #b9b3a8; }
+
 /* Perguntas */
 .perguntas { padding-block: clamp(6rem, 18vh, 12rem); }
 .perguntas > .largura { display: grid; gap: 2.5rem clamp(3rem, 6vw, 7rem); }
@@ -144,10 +150,14 @@ details p { padding-bottom: 1.5rem; max-width: 56ch; color: #b9b3a8; }
 footer { padding-block: 2.5rem; color: var(--cinza); font-size: 1.0625rem; }
 footer .largura { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 1rem 2rem; }
 footer img { width: 9.5rem; opacity: .8; }
+footer a { margin-left: 1.25rem; text-underline-offset: .2em; }
+footer a:first-child { margin-left: 0; }
+footer a:hover { color: var(--osso); }
 
 @media (min-width: 900px) {
   .mochila > .largura { grid-template-columns: minmax(0, 1fr) auto; align-items: center; }
   .perguntas > .largura { grid-template-columns: 2fr 3fr; align-items: start; }
+  .chamada > .largura { grid-template-columns: 2fr 3fr; align-items: center; }
   /* Uma grande com duas ao lado; embaixo, quatro lado a lado. */
   .mosaico { grid-template-columns: repeat(12, 1fr); }
   .mosaico button { grid-column: span 3; }
